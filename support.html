@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Balance - Support</title>
+    <style>
+        :root {
+            --text-primary: #1a1a1a;
+            --text-secondary: #5f6368;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --border: #e8eaed;
+            --accent: #1a73e8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: var(--bg-secondary);
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 16px;
+            border-radius: 18px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 16px;
+        }
+
+        .card {
+            background: var(--bg-primary);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin: 20px 0 12px 0;
+            color: var(--text-primary);
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+        }
+
+        ul {
+            margin: 12px 0 16px 24px;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 32px 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        strong {
+            color: var(--text-primary);
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 8px;
+        }
+
+        .contact-btn:hover {
+            background: #1557b0;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .faq-item:first-child {
+            padding-top: 0;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .faq-answer {
+            color: var(--text-secondary);
+            margin-bottom: 0;
+        }
+
+        .nav-links {
+            margin-top: 16px;
+        }
+
+        .nav-links a {
+            margin: 0 12px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px 16px;
+            }
+            .card {
+                padding: 24px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <!-- Simple SVG logo -->
+            <svg class="logo" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" rx="18" fill="#ffffff"/>
+                <rect x="0.5" y="0.5" width="79" height="79" rx="17.5" stroke="#e0e0e0" fill="none"/>
+                <line x1="65" y1="15" x2="15" y2="65" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+                <text x="26" y="36" font-family="Futura, 'Century Gothic', sans-serif" font-size="28" font-weight="500" fill="#1a1a1a" text-anchor="middle">L</text>
+                <text x="54" y="62" font-family="Futura, 'Century Gothic', sans-serif" font-size="28" font-weight="500" fill="#1a1a1a" text-anchor="middle">B</text>
+            </svg>
+            <h1>Life Balance</h1>
+            <p class="subtitle">Support</p>
+            <div class="nav-links">
+                <a href="index.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+            </div>
+        </header>
+
+        <div class="card">
+            <h2>Contact Us</h2>
+            <p>Have a question, found a bug, or want to suggest a feature? We'd love to hear from you.</p>
+            <a href="mailto:lifebalance.support@gmail.com" class="contact-btn">Email Support</a>
+        </div>
+
+        <div class="card">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <p class="faq-question">How do I add a new habit?</p>
+                <p class="faq-answer">Tap the "+" button in the habit column you want to add to (Good Habits, Bad Habits, or Inner States). Enter a name and customize the scale if needed.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">What is a "Winning Day"?</p>
+                <p class="faq-answer">A winning day is when your total good habit score is higher than your total bad habit score. It's a simple way to see if you're trending positive.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">How do I export my data?</p>
+                <p class="faq-answer">Go to Settings (gear icon) and tap "Export Data". This creates a CSV file you can save, share, or open in any spreadsheet app.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">Is my data backed up?</p>
+                <p class="faq-answer">Your data is stored locally on your device. If you have iCloud Backup enabled for your device, your app data will be included in your backups.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">Do I need to create an account?</p>
+                <p class="faq-answer">No! You can use Life Balance as a guest without signing in. Sign in with Apple is optional and just personalizes your experience.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">How do I delete a habit?</p>
+                <p class="faq-answer">Tap on the habit name to edit it, then scroll down and tap "Delete Habit". Note: this will also delete all entries for that habit.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">Can I change the scale for a habit?</p>
+                <p class="faq-answer">Yes! When editing a habit, you can customize the minimum and maximum values for the tracking scale.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Tips for Success</h2>
+            <ul>
+                <li><strong>Start small</strong> - Begin with 3-5 habits to track, not 20</li>
+                <li><strong>Be consistent</strong> - Log your habits at the same time each day</li>
+                <li><strong>Track inner states</strong> - Understanding how you feel helps connect habits to wellbeing</li>
+                <li><strong>Review weekly</strong> - Look back at your winning days to spot patterns</li>
+                <li><strong>Adjust as needed</strong> - Your habits should evolve as you do</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>App Information</h2>
+            <p><strong>Version:</strong> 1.0</p>
+            <p><strong>Compatibility:</strong> iOS 17.0 and later</p>
+            <p><strong>Devices:</strong> iPhone and iPad</p>
+            <p style="margin-bottom: 0;"><strong>Developer:</strong> Jonas Zimmermann</p>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 Jonas Zimmermann. All rights reserved.</p>
+            <p style="margin-top: 8px;"><a href="index.html">Privacy Policy</a></p>
+        </footer>
+    </div>
+</body>
+</html>
